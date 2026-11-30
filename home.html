@@ -1,0 +1,67 @@
+<html>
+    <head>
+        <title>Home</title>
+    </head>
+    <body>
+            <link rel="stylesheet" href="mystyle.css">
+            <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            </nav>
+            <div class="box">
+                <h1>Employee Registration Form</h1>
+                <div class="form-group"> 
+            
+            </div>            
+            <form action="">
+                <div class="form-group">
+                <label>Title:</label>
+                <div class="radio-group">
+                <input type="radio" name="title" value="Mr">Mr
+                <input type="radio" name="title" value="Mrs">Mrs
+                <input type="radio" name="title" value="Ms">Ms
+                </div>
+                </div>
+                <label>First Name:</label>
+                <input type="text" id="fname" name="fname"><br>
+                <label>Last name:</label>    
+                <input type="text" id="lname" name="lname"><br>
+                <label>Mail Address 1:</label>   
+                <input type="email" id="mailaddress" name="mailaddress"><br>
+                <label>City:</label>
+                <input type="text"><br>
+                <label>State:</label>
+                <select>
+                    <option>Kerala</option>
+                    <option>Tamilnadu</option>
+                </select><br>
+                <label>Zip Code:</label>
+                <input type="number"><br>
+                <label>Upload Photo:</label>
+                <input type="file"><br>
+                <label>Email:</label>
+                <input type="email" id="email" name="email"><br>
+                <label>Mobile Number:</label>
+                <input type="number"><br>
+                <div class="form-group">
+                <label>Languages Known:</label>
+                <div class="language-group">
+                <label>English</label>
+                <input type="checkbox" name="language" value="English">
+                <label>Spanish</label>
+                <input type="checkbox" name="language" value="Spanish">
+                <label>French</label>
+                <input type="checkbox" name="language" value="French"><br>
+                </div>
+                </div>
+                <label>Additional Information:</label>
+                <textarea id="additional-info" name="additional-info"></textarea><br>
+                <div class="button">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset"><br>
+                </div>
+            </div>
+            </form>  
+    </body>
+</html>
